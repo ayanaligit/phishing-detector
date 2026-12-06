@@ -101,11 +101,3 @@ elif risk_score >= 30:
     print("⚠️ SUSPICIOUS")
 else:
     print("🟢 LOW RISK")
-
-print()
-print("Safer Version")
-print("-------------")
-print(f"🔒 Click this for a safer version of this site:")
-print(f"\033]8;;https://theannoyingsite.com//\033\\safe site\033]8;;\033\\")
-print()
-print("Note: This link is provided as a trusted alternative.")
